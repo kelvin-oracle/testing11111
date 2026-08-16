@@ -1,0 +1,13 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#020617"/>
+  <g transform="translate(100, 140) scale(1.1)" stroke="#10b981" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M260 170 C260 60, 50 60, 50 170" />
+    <path d="M10 185 L30 185 C30 170, 280 170, 280 185 L300 185 C305 185, 305 200, 280 205 C200 220, 50 220, 15 205 C0 200, 0 185, 10 185 Z" />
+    <path d="M140 70 L140 170" stroke-opacity="0.5" />
+    <path d="M155 65 C180 65, 180 170, 180 170" />
+    <path d="M130 65 C105 65, 105 170, 105 170" />
+    <path d="M240 170 L265 170 L265 195" />
+  </g>
+  <text x="50%" y="420" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="42" letter-spacing="4">CIVIL HUB</text>
+</svg>

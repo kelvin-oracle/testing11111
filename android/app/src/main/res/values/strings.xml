@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Civil Class Hub</string>
+    <string name="title_activity_main">Civil Class Hub</string>
+    <string name="package_name">site.kelvinsunday.civilhub</string>
+    <string name="custom_url_scheme">site.kelvinsunday.civilhub</string>
+</resources>
